@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+app/data/uploads/
+ocr_env/
+.env
+data/*
+env
+app/data/
